@@ -1,13 +1,59 @@
-# Duet Browser (dub)
+# gripui
 
-Public releases for [Duet Browser](https://duetbrowser.com) — an agentic browser CLI.
+**Pair browsing for you and your AI agent.** One real browser, two drivers: your agent does the clicking, you take the wheel whenever you want and hand it back when you're done.
 
-Installers:
+gripui is a local CLI that drives your own Chrome or Firefox over CDP and WebDriver BiDi. Instead of screenshots or brittle selectors, your agent gets the page as structured state with numbered actions it can act on directly.
 
-```bash
-curl -fsSL https://duetbrowser.com/install.sh | bash
+This repository hosts public releases and the issue tracker. Site and docs: **[gripui.com](https://gripui.com)**.
+
+## Install
+
+macOS / Linux:
+
+```sh
+curl -fsSL https://gripui.com/install.sh | bash
 ```
+
+Windows (PowerShell):
 
 ```powershell
-irm https://duetbrowser.com/install.ps1 | iex
+irm https://gripui.com/install.ps1 | iex
 ```
+
+Requires Chrome or Firefox installed locally. Binaries for macOS (arm64, x64), Linux (x64), and Windows (x64) are on the [Releases](https://github.com/DO-SAY-GO/gripui/releases) page with `SHA256SUMS.txt`; the installers verify checksums.
+
+## The loop
+
+```sh
+gripui go https://example.com   # navigate
+gripui hud                      # numbered actions on the page
+gripui do 3                     # act on one
+gripui hud                      # look again
+```
+
+Refs reset when the page changes, so every action is followed by a fresh `hud`. When a site needs a person (a login, passkey, or MFA prompt), `gripui human-drives` hands you the browser and `gripui agent-drives` hands it back.
+
+## With coding agents
+
+```sh
+gripui teach
+```
+
+This installs a `SKILL.md` into the skill directories of Claude Code, Codex, Gemini CLI, Copilot, and Grok. After that, just ask your agent to do things on the web.
+
+## License
+
+Browser actions need a trial or paid license. Most email addresses qualify for a free 5-day full trial; after that, see [pricing](https://gripui.com/pricing).
+
+```sh
+gripui license activate <key>
+gripui license status
+```
+
+gripui runs locally. It contacts DOSAYGO only for license activation and validation, billing, support, and abuse prevention; browser contents, URLs, cookies, credentials, screenshots, transcripts, and prompts stay on your machine. Transcripts are redacted by default.
+
+Platform licensing, redistribution, and enterprise terms: [gripui.com/enterprise](https://gripui.com/enterprise).
+
+## Issues
+
+Report bugs [here](https://github.com/DO-SAY-GO/gripui/issues), or run `gripui report-issue` from the session where it happened.
