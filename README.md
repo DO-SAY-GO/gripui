@@ -43,7 +43,7 @@ This installs a `SKILL.md` into the skill directories of Claude Code, Codex, Gem
 
 ## License
 
-Browser actions need a trial or paid license. Most email addresses qualify for a free 5-day full trial; after that, see [pricing](https://gripui.com/pricing).
+Browser actions need a paid license: Solo Dev ($79/year, up to 2 of your own machines) or Pro Runner ($499/year, up to 3 machines or CI runners), refundable within two days of activation. See [pricing](https://gripui.com/go/gh-grip-readme?to=pricing).
 
 ```sh
 gripui license activate <key>
