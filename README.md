@@ -4,6 +4,8 @@
 
 gripui is a local CLI that drives your own Chrome or Firefox over CDP and WebDriver BiDi. Instead of screenshots or brittle selectors, your agent gets the page as structured state with numbered actions it can act on directly.
 
+Browser actions need a paid license: Solo Dev is $79 a year, Pro Runner $499 a year. [See pricing](https://gripui.com/go/gh-grip-readme?to=pricing).
+
 This repository hosts public releases and the issue tracker. Site and docs: **[gripui.com](https://gripui.com)**.
 
 ## Install
