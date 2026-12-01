@@ -37,6 +37,8 @@ Refs reset when the page changes, so every action is followed by a fresh `hud`. 
 
 ## With coding agents
 
+For copy-paste setup and browser handoff examples, see [Grip agent recipes](https://github.com/DO-SAY-GO/grip-agent-recipes).
+
 ```sh
 gripui teach
 ```
