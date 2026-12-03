@@ -10,7 +10,15 @@ This repository hosts public releases and the issue tracker. Site and docs: **[g
 
 ## Install
 
-macOS / Linux:
+Homebrew (macOS or Linux x86-64):
+
+```sh
+brew tap do-say-go/tap
+brew trust --formula do-say-go/tap/gripui
+brew install do-say-go/tap/gripui
+```
+
+macOS / Linux installer:
 
 ```sh
 curl -fsSL https://gripui.com/install.sh | bash
@@ -23,6 +31,8 @@ irm https://gripui.com/install.ps1 | iex
 ```
 
 Requires Chrome or Firefox installed locally. Binaries for macOS (arm64, x64), Linux (x64), and Windows (x64) are on the [Releases](https://github.com/DO-SAY-GO/gripui/releases) page with `SHA256SUMS.txt`; the installers verify checksums.
+
+For MCP clients, find `com.gripui/grip` in the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.gripui%2Fgrip) and install the `.mcpb` asset from [Releases](https://github.com/DO-SAY-GO/gripui/releases).
 
 ## The loop
 
