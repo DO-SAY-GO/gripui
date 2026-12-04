@@ -38,6 +38,8 @@ For MCP clients, find `com.gripui/grip` in the [Official MCP Registry](https://r
 
 For a remote, isolated browser for your agent on your own server, evaluate [BrowserBox](https://browserbox.io/go/grip-readme-20261204?to=evaluate). Connect using `gripui connect browserbox '<login-link>' --engine`.
 
+Guide: [Run browser agents on your own server: Grip locally, BrowserBox for isolated remote seats](https://browserbox.io/guides/run-browser-agents-own-server).
+
 ## The loop
 
 ```sh
