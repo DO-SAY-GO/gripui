@@ -61,6 +61,20 @@ gripui teach
 
 This installs a `SKILL.md` into the skill directories of Claude Code, Codex, Gemini CLI, Copilot, and Grok. After that, just ask your agent to do things on the web.
 
+## Guides
+
+Task guides from [gripui.com/learn](https://gripui.com/learn):
+
+- [Let an AI coding agent drive your logged-in browser from the terminal](https://gripui.com/learn/agent-logged-in-browser)
+- [Browser automation without writing Playwright scripts](https://gripui.com/learn/browser-automation-without-playwright)
+- [Hand a login or CAPTCHA to a human mid-run, then continue](https://gripui.com/learn/human-login-captcha-handoff)
+- [Take screenshots of pages behind your login from the command line](https://gripui.com/learn/screenshots-behind-login)
+- [Download files from a site that needs a login, from a script or agent](https://gripui.com/learn/authenticated-downloads)
+- [Give a browser agent a phone-sized viewport](https://gripui.com/learn/phone-viewport)
+- [Give Claude Code or Codex a real browser through MCP](https://gripui.com/learn/mcp-real-browser)
+- [Fill and submit a web form from a script with verification](https://gripui.com/learn/verified-web-form)
+- [Run the same browser task in two browser setups](https://gripui.com/learn/two-browser-setups)
+
 ## License
 
 Browser actions need a paid license: Solo Dev ($79/year, up to 2 of your own machines) or Pro Runner ($499/year, up to 3 machines or CI runners), refundable within two days of activation. See [pricing](https://gripui.com/go/gh-grip-readme?to=pricing).
