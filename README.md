@@ -34,6 +34,10 @@ Requires Chrome or Firefox installed locally. Binaries for macOS (arm64, x64), L
 
 For MCP clients, find `com.gripui/grip` in the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.gripui%2Fgrip) and install the `.mcpb` asset from [Releases](https://github.com/DO-SAY-GO/gripui/releases).
 
+## Remote browser on your server
+
+For a remote, isolated browser for your agent on your own server, evaluate [BrowserBox](https://browserbox.io/go/grip-readme-20261204?to=evaluate). Connect using `gripui connect browserbox '<login-link>' --engine`.
+
 ## The loop
 
 ```sh
@@ -64,7 +68,7 @@ gripui license activate <key>
 gripui license status
 ```
 
-gripui runs locally. It contacts DOSAYGO only for license activation and validation, billing, support, and abuse prevention; browser contents, URLs, cookies, credentials, screenshots, transcripts, and prompts stay on your machine. Transcripts are redacted by default.
+For local browsing, gripui runs locally. It contacts DOSAYGO only for license activation and validation, billing, support, and abuse prevention; browser contents, URLs, cookies, credentials, screenshots, transcripts, and prompts stay on your machine. Transcripts are redacted by default.
 
 Platform licensing, redistribution, and enterprise terms: [gripui.com/enterprise](https://gripui.com/enterprise).
 
