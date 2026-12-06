@@ -54,6 +54,8 @@ Task guides at [gripui.com/learn](https://gripui.com/learn):
 - [Give a browser agent a phone-sized viewport](https://gripui.com/learn/phone-viewport)
 - [Run the same browser task in Chrome (CDP) and Firefox (WebDriver BiDi)](https://gripui.com/learn/two-browser-setups)
 - [Run your first agent browser session with the look-act-look loop](https://gripui.com/learn/first-session)
+- [When a site blocks a headless browser: use a real signed-in browser and hand checks to a person](https://gripui.com/learn/site-blocks-headless-browser)
+- [Log in once and fork a persistent browser profile per agent or git worktree](https://gripui.com/learn/agent-profiles-login-once)
 
 ## Remote browser on your server
 
