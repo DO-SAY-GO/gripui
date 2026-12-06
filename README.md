@@ -38,6 +38,23 @@ Requires Chrome or Firefox installed locally. Binaries for macOS (arm64, x64), L
 
 For MCP clients, find `com.gripui/grip` in the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.gripui%2Fgrip) and install the `.mcpb` asset from [Releases](https://github.com/DO-SAY-GO/gripui/releases).
 
+## Guides
+
+Task guides at [gripui.com/learn](https://gripui.com/learn):
+
+- [Hand an agent's login, 2FA, or CAPTCHA to a human mid-run, then continue](https://gripui.com/learn/human-login-captcha-handoff)
+- [Let an AI coding agent drive your logged-in browser from the terminal](https://gripui.com/learn/agent-logged-in-browser)
+- [Give Claude Code or Codex a real browser through MCP](https://gripui.com/learn/mcp-real-browser)
+- [Browser automation without writing Playwright scripts](https://gripui.com/learn/browser-automation-without-playwright)
+- [Isolate an agent in a dedicated browser profile and sign in for it](https://gripui.com/learn/human-handoff)
+- [Take screenshots of pages behind your login from the command line](https://gripui.com/learn/screenshots-behind-login)
+- [Download files from a site that needs a login, from a script or agent](https://gripui.com/learn/authenticated-downloads)
+- [Fill and submit a web form from a script with verification](https://gripui.com/learn/verified-web-form)
+- [Find form fields, enter values, and verify what the site saved](https://gripui.com/learn/forms)
+- [Give a browser agent a phone-sized viewport](https://gripui.com/learn/phone-viewport)
+- [Run the same browser task in Chrome (CDP) and Firefox (WebDriver BiDi)](https://gripui.com/learn/two-browser-setups)
+- [Run your first agent browser session with the look-act-look loop](https://gripui.com/learn/first-session)
+
 ## Remote browser on your server
 
 For a remote, isolated browser for your agent on your own server, evaluate [BrowserBox](https://browserbox.io/go/grip-readme-20261204?to=evaluate). Connect using `gripui connect browserbox '<login-link>' --engine`.
@@ -64,20 +81,6 @@ gripui teach
 ```
 
 This installs a `SKILL.md` into the skill directories of Claude Code, Codex, Gemini CLI, Copilot, and Grok. After that, just ask your agent to do things on the web.
-
-## Guides
-
-Task guides from [gripui.com/learn](https://gripui.com/learn):
-
-- [Let an AI coding agent drive your logged-in browser from the terminal](https://gripui.com/learn/agent-logged-in-browser)
-- [Browser automation without writing Playwright scripts](https://gripui.com/learn/browser-automation-without-playwright)
-- [Hand a login or CAPTCHA to a human mid-run, then continue](https://gripui.com/learn/human-login-captcha-handoff)
-- [Take screenshots of pages behind your login from the command line](https://gripui.com/learn/screenshots-behind-login)
-- [Download files from a site that needs a login, from a script or agent](https://gripui.com/learn/authenticated-downloads)
-- [Give a browser agent a phone-sized viewport](https://gripui.com/learn/phone-viewport)
-- [Give Claude Code or Codex a real browser through MCP](https://gripui.com/learn/mcp-real-browser)
-- [Fill and submit a web form from a script with verification](https://gripui.com/learn/verified-web-form)
-- [Run the same browser task in two browser setups](https://gripui.com/learn/two-browser-setups)
 
 ## License
 
