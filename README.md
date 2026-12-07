@@ -34,6 +34,11 @@ Windows (PowerShell):
 irm https://gripui.com/install.ps1 | iex
 ```
 
+Other routes:
+
+- Scoop (Windows): `scoop bucket add dosaygo https://github.com/DO-SAY-GO/scoop-bucket` then `scoop install gripui`
+- Claude Code plugin marketplace: `/plugin marketplace add DO-SAY-GO/grip-plugin` then `/plugin install grip@dosaygo-grip` (the plugin does not install the binary)
+
 Requires Chrome or Firefox installed locally. Binaries for macOS (arm64, x64), Linux (x64), and Windows (x64) are on the [Releases](https://github.com/DO-SAY-GO/gripui/releases) page with `SHA256SUMS.txt`; the installers verify checksums.
 
 For MCP clients, find `com.gripui/grip` in the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.gripui%2Fgrip) and install the `.mcpb` asset from [Releases](https://github.com/DO-SAY-GO/gripui/releases).
