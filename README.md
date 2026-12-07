@@ -38,6 +38,15 @@ Requires Chrome or Firefox installed locally. Binaries for macOS (arm64, x64), L
 
 For MCP clients, find `com.gripui/grip` in the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.gripui%2Fgrip) and install the `.mcpb` asset from [Releases](https://github.com/DO-SAY-GO/gripui/releases).
 
+Claude Code plugin (after installing `gripui` above; the plugin is free, Grip itself needs a paid key):
+
+```
+/plugin marketplace add DO-SAY-GO/grip-plugin
+/plugin install grip@dosaygo-grip
+```
+
+Details and pricing: https://gripui.com/go/pkg-claude-grip?to=pricing
+
 ## Guides
 
 Task guides at [gripui.com/learn](https://gripui.com/learn):
