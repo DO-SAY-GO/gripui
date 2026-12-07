@@ -36,6 +36,7 @@ irm https://gripui.com/install.ps1 | iex
 
 Other routes:
 
+- Nix (macOS arm64/x64, Linux x86-64; unfree binary): `NIXPKGS_ALLOW_UNFREE=1 nix run --impure github:DO-SAY-GO/gripui -- --version` ([pricing](https://gripui.com/go/pkg-nix-grip?to=pricing))
 - Scoop (Windows): `scoop bucket add dosaygo https://github.com/DO-SAY-GO/scoop-bucket` then `scoop install gripui`
 - Claude Code plugin marketplace: `/plugin marketplace add DO-SAY-GO/grip-plugin` then `/plugin install grip@dosaygo-grip` (the plugin does not install the binary)
 
