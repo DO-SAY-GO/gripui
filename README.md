@@ -4,7 +4,7 @@
 
 gripui is a local CLI that drives your own Chrome or Firefox over CDP and WebDriver BiDi. Instead of screenshots or brittle selectors, your agent gets the page as structured state with numbered actions it can act on directly.
 
-[![gripui CLI running select, hud, and click to filter dependent dropdowns in Chrome on quotes.toscrape.com](readme-files/quotes-dropdown-demo.webp)](https://gripui.com/go/gh-gripui-readme-demo?to=pricing)
+[![gripui CLI running select, hud, and click to filter dependent dropdowns in Chrome on quotes.toscrape.com](readme-files/quotes-dropdown-demo.webp)](https://gripui.com/go/gh-gripui-readme-demo?to=handoff)
 
 `gripui select`, `gripui hud`, and `gripui click` driving dependent dropdowns in Chrome on `quotes.toscrape.com` after a page reload.
 
