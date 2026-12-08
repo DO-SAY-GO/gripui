@@ -53,6 +53,8 @@ Claude Code plugin (after installing `gripui` above; the plugin is free, Grip it
 
 Details and pricing: https://gripui.com/go/pkg-claude-grip?to=pricing
 
+gripui MCP and handoff: [gripui MCP: a real browser for Claude Code and Codex](https://gripui.com/learn/mcp-real-browser), and [human handoff for agent login, 2FA, and CAPTCHA](https://gripui.com/handoff).
+
 ## Guides
 
 Task guides at [gripui.com/learn](https://gripui.com/learn):
