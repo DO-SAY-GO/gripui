@@ -8,20 +8,20 @@
   outputs =
     { self, nixpkgs }:
     let
-      version = "6.5.2";
+      version = "6.5.3";
 
       sources = {
         aarch64-darwin = {
           url = "https://github.com/DO-SAY-GO/gripui/releases/download/v${version}/gripui-macos-arm64.zip";
-          hash = "sha256-LEi1wCvoccGb2WRcp6cUfWHbzwy9AgtDifrhpOLUjA8=";
+          hash = "sha256-P7bE2VHk+VeIcj/p4lDCk0/hJDhQe8M+dim33Ct+1Dg=";
         };
         x86_64-darwin = {
           url = "https://github.com/DO-SAY-GO/gripui/releases/download/v${version}/gripui-macos-x64.zip";
-          hash = "sha256-8j+w+qB3fVDgw0ZzH12ZMUfPOiuepKVZn9/Lf3pQdDE=";
+          hash = "sha256-uGWf93OVYmv6nTyoZYafuZVnC3K5vY+HbAelLiBeKo4=";
         };
         x86_64-linux = {
           url = "https://github.com/DO-SAY-GO/gripui/releases/download/v${version}/gripui-linux-x64.tar.gz";
-          hash = "sha256-SecAliyw5E3ipdBr7QYfKkdisXw5CTuA+SNNDgHeFBI=";
+          hash = "sha256-XN1GozlwR0tTWrbygfkbnwJtmEa2khSCw4UpYKxiqok=";
         };
       };
 
