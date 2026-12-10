@@ -38,7 +38,7 @@ Other routes:
 
 - Nix (macOS arm64/x64, Linux x86-64; unfree binary): `NIXPKGS_ALLOW_UNFREE=1 nix run --impure github:DO-SAY-GO/gripui -- --version` ([pricing](https://gripui.com/go/pkg-nix-grip?to=pricing))
 - Scoop (Windows): `scoop bucket add dosaygo https://github.com/DO-SAY-GO/scoop-bucket` then `scoop install gripui`
-- Claude Code plugin marketplace: `/plugin marketplace add DO-SAY-GO/grip-plugin` then `/plugin install grip@dosaygo-grip` (the plugin does not install the binary)
+- Claude Code plugin marketplace: `/plugin marketplace add DO-SAY-GO/grip-plugin` then `/plugin install grip@dosaygo-grip` (the plugin does not install the binary); also listed in [awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins#readme)
 
 Requires Chrome or Firefox installed locally. Binaries for macOS (arm64, x64), Linux (x64), and Windows (x64) are on the [Releases](https://github.com/DO-SAY-GO/gripui/releases) page with `SHA256SUMS.txt`; the installers verify checksums.
 
