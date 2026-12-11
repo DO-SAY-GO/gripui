@@ -4,11 +4,12 @@
 
 gripui is a local CLI that drives your own Chrome or Firefox over CDP and WebDriver BiDi. Instead of screenshots or brittle selectors, your agent gets the page as structured state with numbered actions it can act on directly.
 
+**Installed gripui and need a key?** Browser actions need a paid license: Solo Dev is $79/year (2 machines, 2-day refund) and Pro Runner is $499/year. [**Get a Grip license**](https://gripui.com/go/gh-gripui-readme-key?to=pricing)
+
 [![gripui CLI running select, hud, and click to filter dependent dropdowns in Chrome on quotes.toscrape.com](readme-files/quotes-dropdown-demo.webp)](https://gripui.com/go/gh-gripui-readme-demo?to=handoff)
 
 `gripui select`, `gripui hud`, and `gripui click` driving dependent dropdowns in Chrome on `quotes.toscrape.com` after a page reload.
 
-Browser actions need a paid license: Solo Dev is $79 a year, Pro Runner $499 a year. [See pricing](https://gripui.com/go/gh-grip-readme?to=pricing).
 
 This repository hosts public releases and the issue tracker. Site and docs: **[gripui.com](https://gripui.com)**.
 
