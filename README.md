@@ -4,7 +4,7 @@
 
 gripui is a local CLI that drives your own Chrome or Firefox over CDP and WebDriver BiDi. Instead of screenshots or brittle selectors, your agent gets the page as structured state with numbered actions it can act on directly.
 
-**Installed gripui and need a key?** Browser actions need a paid license: Solo Dev is $79/year (2 machines, 2-day refund) and Pro Runner is $499/year. [**Get a Grip license**](https://gripui.com/go/gh-gripui-readme-key?to=pricing)
+**Installed gripui and need a key?** Browser actions need a paid license: Solo Dev is $129/year (2 machines, 2-day refund) and Pro Runner is $499/year. [**Get a Grip license**](https://gripui.com/go/gh-gripui-readme-key?to=pricing)
 
 [![gripui CLI running select, hud, and click to filter dependent dropdowns in Chrome on quotes.toscrape.com](readme-files/quotes-dropdown-demo.webp)](https://gripui.com/go/gh-gripui-readme-demo?to=handoff)
 
@@ -104,7 +104,7 @@ This installs a `SKILL.md` into the skill directories of Claude Code, Codex, Gem
 
 ## License
 
-Browser actions need a paid license: Solo Dev ($79/year, up to 2 of your own machines) or Pro Runner ($499/year, up to 3 machines or CI runners), refundable within two days of activation. See [pricing](https://gripui.com/go/gh-grip-readme?to=pricing).
+Browser actions need a paid license: Solo Dev ($129/year, up to 2 of your own machines) or Pro Runner ($499/year, up to 3 machines or CI runners), refundable within two days of activation. See [pricing](https://gripui.com/go/gh-grip-readme?to=pricing).
 
 ```sh
 gripui license activate <key>

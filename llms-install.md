@@ -5,7 +5,7 @@ Grip (`gripui`) is a local CLI and stdio MCP server (`gripui mcp`) that drives y
 ## Requirements and License
 
 - Chrome or Firefox installed locally.
-- Browser actions require a paid Grip license: Solo Dev ($79/year, up to 2 of your own machines) or Pro Runner ($499/year, up to 3 machines or CI runners), refundable within 2 days of activation.
+- Browser actions require a paid Grip license: Solo Dev ($129/year, up to 2 of your own machines) or Pro Runner ($499/year, up to 3 machines or CI runners), refundable within 2 days of activation.
 - Pricing: https://gripui.com/go/pkg-cline-grip?to=pricing
 - Terms: https://gripui.com/terms
 
